@@ -1243,6 +1243,7 @@ main.can-pick #hat:hover {
 
 #spotlight.leaving {
   opacity: 0;
+  pointer-events: none; /* clicks reach the page while it fades */
 }
 
 #spotlight-name {
