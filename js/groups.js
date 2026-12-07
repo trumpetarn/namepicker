@@ -100,7 +100,9 @@ function showActiveGroup() {
   chosen.textContent = '';
   hideUndo();
   reelPos = 0;
+  // Nothing of the previous group's pick stays: the hat's slip and the open present
   resetHat();
+  resetGift();
   updateToggleLabel();
   renderTabs();
   renderHistory();
