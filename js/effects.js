@@ -79,8 +79,10 @@ function fitSpotlightName() {
 
 function hideSpotlight() {
   const el = document.getElementById('spotlight');
-  clearTimeout(spotlightTimer);
+  // Already fading: keep its timer, which hides it. Cancelling it here left the spotlight
+  // invisible on top of the page, blocking every click (issue #11).
   if (el.hidden || el.classList.contains('leaving')) return;
+  clearTimeout(spotlightTimer);
   el.classList.add('leaving');
   spotlightTimer = setTimeout(() => {
     el.hidden = true;
