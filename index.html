@@ -345,15 +345,40 @@
           <div id="gift-tag"><span></span></div>
           <svg id="gift" viewBox="0 0 200 170" role="button" tabindex="0" aria-label="Öppna julklappen">
             <g class="gift-box">
+              <!-- Inside the open box (under the lid when it's on): its back wall and tissue paper -->
+              <path d="M44 76 L48 66 L164 66 L160 76 Z" fill="#7f1717"/>
+              <path d="M48 76 L52 69 L158 69 L156 76 Z" fill="#3d0a0a"/>
+              <g fill="#fff8e7" stroke="#e8d9b5" stroke-width="1" stroke-linejoin="round">
+                <path d="M54 77 L62 62 L72 72 L82 60 L90 71 L100 76 Z"/>
+                <path d="M108 76 L116 61 L126 70 L136 60 L144 70 L154 77 Z"/>
+              </g>
               <rect x="38" y="76" width="124" height="88" rx="4" fill="#c62828"/>
               <rect x="134" y="76" width="28" height="88" rx="4" fill="#a31f1f"/>
-              <g fill="#f8e7b0" opacity="0.55">
-                <circle cx="56" cy="96" r="3"/><circle cx="74" cy="122" r="3"/><circle cx="56" cy="148" r="3"/>
-                <circle cx="126" cy="98" r="3"/><circle cx="146" cy="124" r="3"/><circle cx="126" cy="150" r="3"/>
+              <!-- Wrapping paper: white snowflakes and gold dots -->
+              <g stroke="#fff8e7" stroke-width="1.6" stroke-linecap="round" opacity="0.8">
+                <path d="M57 89 v10 M52 94 h10 M53.5 90.5 l7 7 M60.5 90.5 l-7 7"/>
+                <path d="M76 140 v10 M71 145 h10 M72.5 141.5 l7 7 M79.5 141.5 l-7 7"/>
+                <path d="M124 136 v10 M119 141 h10 M120.5 137.5 l7 7 M127.5 137.5 l-7 7"/>
               </g>
+              <g stroke="#f0d6d6" stroke-width="1.4" stroke-linecap="round" opacity="0.55">
+                <path d="M146 92 v8 M142 96 h8 M143.2 93.2 l5.6 5.6 M148.8 93.2 l-5.6 5.6"/>
+              </g>
+              <g fill="#f4c542">
+                <circle cx="78" cy="96" r="2.2"/><circle cx="52" cy="150" r="2.2"/><circle cx="122" cy="98" r="2.2"/>
+                <circle cx="148" cy="148" r="1.8" opacity="0.7"/>
+              </g>
+              <!-- The ribbon: darker edges, a shine down the middle, darker on the side -->
               <rect x="91" y="76" width="18" height="88" fill="#f4c542"/>
-              <rect x="38" y="112" width="124" height="16" fill="#f4c542"/>
-              <rect x="40" y="76" width="120" height="5" fill="#5c0f0f"/>
+              <rect x="38" y="112" width="96" height="16" fill="#f4c542"/>
+              <rect x="134" y="112" width="28" height="16" fill="#c9971f"/>
+              <g stroke="#b8861a" stroke-width="1.5">
+                <path d="M91.75 76 V112 M108.25 76 V112 M91.75 128 V164 M108.25 128 V164"/>
+                <path d="M38 112.75 H91 M109 112.75 H134 M38 127.25 H91 M109 127.25 H134"/>
+              </g>
+              <g stroke="#fff3c4" stroke-width="1.5" opacity="0.8">
+                <path d="M100 76 V112 M100 128 V164 M38 120 H91 M109 120 H134"/>
+              </g>
+              <rect x="40" y="76" width="120" height="3" fill="#5c0f0f"/>
             </g>
             <g class="gift-lid">
               <rect x="32" y="58" width="136" height="24" rx="3" fill="#d32f2f"/>
