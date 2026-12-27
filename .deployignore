@@ -17,6 +17,7 @@ tsconfig/
 eslint.config.js
 package.json
 pnpm-lock.yaml
+pnpm-workspace.yaml
 README.md
 CLAUDE.md
 LICENSE
