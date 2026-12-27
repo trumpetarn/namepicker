@@ -1,0 +1,5 @@
+# eslint-plugin-html still asks for htmlparser2 10, which pulls in a domutils
+# with known vulnerabilities (fixed in 4.1.0, no fix for 3.x). Remove this when
+# the plugin depends on htmlparser2 11 or later.
+overrides:
+  eslint-plugin-html>htmlparser2: ^11.0.0
